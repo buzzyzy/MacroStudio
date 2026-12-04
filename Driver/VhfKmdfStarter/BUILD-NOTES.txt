@@ -1,0 +1,3 @@
+Not buildable as-is: this is an explicit driver integration placeholder.
+Use Visual Studio 2022 + Windows Driver Kit matching the target Windows SDK.
+Do all driver development and signing in an isolated test VM.

@@ -1,0 +1,22 @@
+BUILD A SELF-CONTAINED WINDOWS EXE
+
+This source package includes a GitHub Actions workflow at:
+  .github/workflows/windows-release.yml
+
+To generate the actual Windows executable without installing Visual Studio:
+  1. Upload this project folder to a GitHub repository.
+  2. Open the repository's Actions tab.
+  3. Select "Build MacroStudio Windows x64".
+  4. Click "Run workflow".
+  5. Download the "MacroStudio-win-x64" artifact when the run finishes.
+  6. Extract it and run MacroStudio.App.exe.
+
+The workflow builds on a real Windows runner using the .NET 8 SDK and
+publishes a self-contained single-file win-x64 executable.
+
+IMPORTANT:
+- This environment does not have the .NET SDK or a Windows build host,
+  so it cannot produce or verify the EXE directly.
+- This is the honest automated route to a real Windows executable.
+- The virtual HID KMDF/VHF driver remains a separate, incomplete starter
+  and is NOT included as a working installable driver.
